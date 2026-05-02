@@ -23,11 +23,12 @@ st.set_page_config(
     initial_sidebar_state="expanded",
 )
 
-st.markdown("""
-<script>
-localStorage.clear();
-sessionStorage.clear();
-</script>
+APP_VERSION = "v1.0.1"  # हर deploy पर बदलना
+
+st.markdown(f"""
+<meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+<meta http-equiv="Pragma" content="no-cache">
+<meta http-equiv="Expires" content="0">
 """, unsafe_allow_html=True)
 
 # ─────────────────────────────────────────────────────────────
