@@ -23,6 +23,14 @@ st.set_page_config(
     initial_sidebar_state="expanded",
 )
 
+st.markdown("""
+<script>
+localStorage.clear();
+sessionStorage.clear();
+</script>
+""", unsafe_allow_html=True)
+
+st.experimental_set_query_params(cache="clear")
 # ─────────────────────────────────────────────────────────────
 # Custom CSS - Clean Modern UI
 # ─────────────────────────────────────────────────────────────
